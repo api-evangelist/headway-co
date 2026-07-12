@@ -54,6 +54,10 @@ modified: '2026-05-25'
 specificationVersion: '0.20'
 apis: []
 common:
+  - type: VulnerabilityDisclosure
+    url: security/headway-co-vulnerability-disclosure.yml
+  - type: DomainSecurity
+    url: security/headway-co-domain-security.yml
   - type: Website
     url: https://headway.co
   - type: ForProviders
